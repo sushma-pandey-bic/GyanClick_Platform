@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#b32a32"/>
+  <circle cx="340" cy="30" r="70" fill="#ffffff" opacity="0.14"/>
+  <circle cx="40" cy="210" r="60" fill="#ffffff" opacity="0.14"/>
+  <g font-family="Georgia, serif" fill="#fff"><text x="60" y="140" font-size="110" font-weight="bold">Aa</text></g><path d="M230 70 H350 M230 100 H340 M230 130 H350 M230 160 H320" stroke="#f5b82e" stroke-width="7" stroke-linecap="round"/>
+</svg>

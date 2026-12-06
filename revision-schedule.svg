@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="700" height="250">
+  <rect width="700" height="250" rx="14" fill="#ffffff"/>
+  <path d="M50 150 H650" stroke="#15213b" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Verdana, sans-serif" text-anchor="middle" fill="#15213b">
+    <circle cx="80" cy="150" r="16" fill="#d9363e"/><text x="80" y="156" font-size="16" fill="#fff" font-weight="bold">1</text>
+    <circle cx="200" cy="150" r="16" fill="#f5b82e"/><text x="200" y="156" font-size="16" font-weight="bold">2</text>
+    <circle cx="340" cy="150" r="16" fill="#1f6f5c"/><text x="340" y="156" font-size="16" fill="#fff" font-weight="bold">4</text>
+    <circle cx="490" cy="150" r="16" fill="#2f4fa3"/><text x="490" y="156" font-size="16" fill="#fff" font-weight="bold">7</text>
+    <circle cx="620" cy="150" r="16" fill="#15213b"/><text x="620" y="156" font-size="16" fill="#fff" font-weight="bold">14</text>
+    <text x="80" y="108" font-size="15">Learn it</text>
+    <text x="200" y="108" font-size="15">Quick recall</text>
+    <text x="340" y="108" font-size="15">Flip chits</text>
+    <text x="490" y="108" font-size="15">Mini test</text>
+    <text x="620" y="108" font-size="15">Final check</text>
+    <text x="350" y="205" font-size="14" fill="#4a5873">Day number after first study. Short and often beats one long night.</text>
+  </g>
+</svg>

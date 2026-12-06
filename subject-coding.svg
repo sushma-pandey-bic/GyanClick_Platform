@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <rect width="400" height="220" fill="#1f6f5c"/>
+  <circle cx="340" cy="30" r="70" fill="#ffffff" opacity="0.14"/>
+  <circle cx="40" cy="210" r="60" fill="#ffffff" opacity="0.14"/>
+  <g font-family="Consolas, Menlo, monospace" fill="#fff" font-weight="bold"><text x="60" y="130" font-size="90">&lt;/&gt;</text></g><rect x="250" y="80" width="90" height="12" rx="6" fill="#f5b82e"/><rect x="250" y="104" width="64" height="12" rx="6" fill="#ffffff" opacity="0.8"/><rect x="250" y="128" width="78" height="12" rx="6" fill="#ffffff" opacity="0.8"/>
+</svg>
